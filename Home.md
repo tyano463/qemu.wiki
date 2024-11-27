@@ -1,9 +1,25 @@
-Welcome to the qemu wiki!
+# summary
+
+This is local uart emulator
+
+An evaluation board (evk) or a counterpart UART device is not necessary.
+Everything can be completed with just a PC .
+
+ By simply preparing a stub for reading and writing to /dev/ttyQEMU[0-9],
+it becomes possible to communicate with the counterpart via UART.
+
+
+# requirement
+
+|name | place |
+|-|- |
+|virtual tty driver | https://github.com/tyano463/cdev_ipc
 
 
 # build
 ```
 git clone --recursive --depth 1 -b renesas/ra2l1-local-uart https://github.com/tyano463/qemu
+make -C qemu/hw/arm/gpio_gui_lib/
 mkdir build_qemu
 cd build_qemu
 ../qemu/configure --target-list="arm-softmmu" --enable-debug --disable-docs
