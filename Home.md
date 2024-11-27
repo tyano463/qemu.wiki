@@ -1,11 +1,11 @@
 # summary
 
-This is local uart emulator
+This is local uart emulator.
 
-An evaluation board (evk) or a counterpart UART device is not necessary.
+An evaluation board (evk) or a counterpart UART device is not necessary.  
 Everything can be completed with just a PC .
 
- By simply preparing a stub for reading and writing to /dev/ttyQEMU[0-9],
+ By simply preparing a stub for reading and writing to /dev/ttyQEMU[0-9],  
 it becomes possible to communicate with the counterpart via UART.
 
 
