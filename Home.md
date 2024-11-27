@@ -1,6 +1,6 @@
 # summary
 
-This is local uart emulator.
+This is local uart emulator for [Renesas RA2L1](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus/ra2l1-48mhz-arm-cortex-m23-ultra-low-power-general-purpose-microcontroller).
 
 An evaluation board (evk) or a counterpart UART device is not necessary.  
 Everything can be completed with just a PC .
