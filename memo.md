@@ -16,8 +16,8 @@ dd if=/usr/share/edk2/aarch64/QEMU_EFI.fd of=efi.img conv=notrunc
 
 sudo qemu-system-aarch64 -M virt -cpu cortex-a710 -m 2048 \
 -kernel output/images/Image \
--device virtio-gpu-gl-pci \
--display gtk,gl=on,show-cursor=on \
+-device virtio-gpu \
+-display gtk,show-cursor=on \
 -append "root=/dev/vda console=ttyS0" \
 -drive if=pflash,format=raw,file=efi.img,readonly=on \
 -drive if=pflash,format=raw,file=varstore.img \
