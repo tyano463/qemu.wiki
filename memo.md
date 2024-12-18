@@ -26,5 +26,7 @@ sudo qemu-system-aarch64 -M virt -cpu cortex-a710 -m 2048 \
 -device driver=virtio-net,netdev=my_net_id \
 -device qemu-xhci \
 -serial stdio \
+-device usb-mouse \
+-device usb-kbd \
 -vnc :0
 ```
