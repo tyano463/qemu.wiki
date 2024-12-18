@@ -28,5 +28,6 @@ sudo qemu-system-aarch64 -M virt -cpu cortex-a710 -m 2048 \
 -serial stdio \
 -device usb-mouse \
 -device usb-kbd \
+-device usb-tablet \
 -vnc :0
 ```
